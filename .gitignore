@@ -1,0 +1,39 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+
+# Migration inputs, generated projects, sessions and reports
+/workspace/
+.phoenix/
+*.log
+
+# Local environment and editor/OS files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local project introduction materials
+/project-intro/
+
+# Keep the eight skills loaded by src/agents/factory.ts plus the DevEco CLI skill.
+# Keep their complete reference trees and scripts for a usable checkout.
+/skills/*
+!/skills/deveco-cli/
+!/skills/hmos-arkui-develop-skill/
+!/skills/hmos-one-sdk-skill/
+!/skills/hmos-arkts-knowledge-retriever/
+!/skills/hmos-arkui-knowledge-retriever/
+!/skills/hmos-arkts-syntax-checker/
+!/skills/hmos-arkui-mvvm-pattern/
+!/skills/hmos-arkui-statemgt-migration/
+!/skills/hmos-arkui-longtake-transition/

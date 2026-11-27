@@ -1,0 +1,29 @@
+{
+  "name": "phoenix-a2h",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-agent Android -> HarmonyOS NEXT (ArkTS/ArkUI, API 24) migration system built on Pi Agent SDK",
+  "type": "module",
+  "bin": {
+    "phoenix": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "phoenix": "tsx src/cli.ts",
+    "scan": "tsx src/cli.ts scan",
+    "status": "tsx src/cli.ts status"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.3.0",
+    "typebox": "^1.3.27"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "project": "Landing",
+  "workspaceRoot": "./workspace",
+  "input": {
+    "androidDir": "Landing_Android",
+    "screenshotsDir": "Android_images"
+  },
+  "harmony": {
+    "projectDir": "Landing_HarmonyOS",
+    "appName": "Landing",
+    "bundleName": "com.peter.landing",
+    "apiLevel": 24,
+    "stateMgmt": "V2"
+  },
+  "device": {
+    "emulatorName": "Pura 90",
+    "serial": ""
+  },
+  "models": {
+    "analystDoc": "glm-coding-plan/glm-5.3-flash",
+    "vision": "glm-coding-plan/glm-5.3-flash",
+    "migrator": "glm-coding-plan/glm-5.3-flash",
+    "testPlanner": "glm-coding-plan/glm-5.3-flash",
+    "testRunner": "glm-coding-plan/glm-5.3-flash"
+  },
+  "scan": {
+    "exclude": ["**/build/**", "**/.gradle/**", "**/.idea/**", "**/generated/**", "**/src/test/**", "**/src/androidTest/**"]
+  },
+  "analyst": { "mapConcurrency": 4, "maxReadFollowUps": 2 },
+  "plan": { "versionLocMin": 3000, "versionLocMax": 12000 },
+  "migrator": {
+    "sessionStrategy": "fresh-with-handoff",
+    "maxFixRounds": 5,
+    "maxCheckFollowUps": 3,
+    "compaction": { "enabled": true, "reserveTokens": 16384, "keepRecentTokens": 30000 }
+  },
+  "tester": {
+    "maxStepsPerCase": 15,
+    "runnerTimeoutSec": 600,
+    "regressionSetSize": 15,
+    "gate": { "p0": 1.0, "p1": 0.9 }
+  },
+  "humanInLoop": false
+}
